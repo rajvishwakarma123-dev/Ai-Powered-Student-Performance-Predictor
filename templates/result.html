@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block title %}
+Prediction Result
+{% endblock %}
+
+{% block content %}
+<div class="result">
+    <p class="feedback">{{feedback}}</p>
+    <h2>Predicted Percentage</h2>
+    <h1 class="sscore">{{prediction}}%</h1>
+    <a class="btn" href="/">Predict Again!</a>
+</div>
+
+{% endblock %}
